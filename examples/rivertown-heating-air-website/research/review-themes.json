@@ -1,0 +1,25 @@
+{
+  "themes": [
+    {
+      "theme": "Fast emergency response",
+      "weight": "high",
+      "evidence": [
+        "review-emergency"
+      ]
+    },
+    {
+      "theme": "Honest diagnosis / no upsell",
+      "weight": "high",
+      "evidence": [
+        "review-honest-pricing"
+      ]
+    },
+    {
+      "theme": "Local & long-standing",
+      "weight": "medium",
+      "evidence": [
+        "owner-call"
+      ]
+    }
+  ]
+}

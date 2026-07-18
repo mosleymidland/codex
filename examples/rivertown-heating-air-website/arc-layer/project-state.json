@@ -1,0 +1,24 @@
+{
+  "businessName": "Rivertown Heating & Air",
+  "businessProblem": "Rivertown gets strong word-of-mouth but its current website does not communicate reliability or make it easy to request emergency service, so it loses jobs to larger competitors that rank and convert better.",
+  "constraints": "Owner-operated; no in-house dev. Must be maintainable by a coding agent. No unverified licensing or warranty claims. Launch within 6 weeks.",
+  "currentRoleKey": "launch_lead",
+  "currentStageKey": "launch",
+  "engagementObjective": "Replace an outdated one-page site with a conversion-focused website that books more repair and installation jobs across the Great Lakes Bay region.",
+  "fields": {
+    "engagement.business_problem": "Rivertown gets strong word-of-mouth but its current website does not communicate reliability or make it easy to request emergency service, so it loses jobs to larger competitors that rank and convert better.",
+    "engagement.constraints": "Owner-operated; no in-house dev. Must be maintainable by a coding agent. No unverified licensing or warranty claims. Launch within 6 weeks.",
+    "engagement.intended_outcome": "More qualified service requests (calls + form submissions) from Midland, Bay City, and Saginaw, with a site that credibly signals fast, reliable, licensed service.",
+    "engagement.scope": "Marketing website: home, services, service pages, service areas, about, reviews, contact. Excludes CRM and booking software integration beyond a contact form.",
+    "launch.production_url": "https://rivertownheatingair.com",
+    "launch.rollback_plan": "Keep the previous single-page site deployable; DNS TTL lowered to 300s for fast rollback within 5 minutes.",
+    "strategy.conversion_objective": "Request service (call or form submission)",
+    "strategy.target_audience": "Homeowners in the Great Lakes Bay region with an urgent or planned HVAC need"
+  },
+  "id": "prj_0ba081de-c0b",
+  "intendedOutcome": "More qualified service requests (calls + form submissions) from Midland, Bay City, and Saginaw, with a site that credibly signals fast, reliable, licensed service.",
+  "name": "Rivertown Heating & Air — Website",
+  "projectType": "website",
+  "websiteUrl": "https://rivertownheatingair.example.com",
+  "workflowStatus": "active"
+}

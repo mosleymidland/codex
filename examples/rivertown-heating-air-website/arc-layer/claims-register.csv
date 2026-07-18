@@ -1,0 +1,6 @@
+claim,status,permitted_usage,risk,owner,supporting_evidence,notes
+Average emergency response time is about 45 minutes in-season.,client_reported,May reference as 'fast response' on site; do not state exact minutes without dispatch data.,medium,research_lead,ev_a1823817-717|ev_bb76f20a-0f0,Corroborated by one review; not independently measured.
+Licensed and insured HVAC contractor.,unresolved,Do NOT publish until license number is verified.,high,research_lead,ev_a1823817-717,Need license number + insurance certificate before publishing.
+12 years in business serving the Great Lakes Bay region.,client_reported,OK to use as 'over a decade of local service'.,low,research_lead,ev_a1823817-717,
+Cheapest HVAC service in the region.,prohibited,"Never use price-leadership claims; positioning is honesty, not cheapness.",high,positioning_lead,,"Reviews praise honesty, not low price. Avoid a race to the bottom."
+Homeowners value honest diagnosis over the lowest price.,inferred,"Use as a positioning theme, not a factual guarantee.",low,strategy_lead,ev_99f7dd87-a45,Strategic inference from review themes.
